@@ -1,0 +1,33 @@
+# Rust
+/target/
+Cargo.lock
+*.pdb
+
+# ONNX Models (too large for git)
+*.onnx
+*.onnx_data
+*.onnx_data_*
+src/core/brain/onnx/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
